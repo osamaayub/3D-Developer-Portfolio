@@ -25,14 +25,12 @@ import threejs from "./tech/threejs.svg";
 
 
 
-import iifatech from "./company/iifatech.jpeg";
 import Portfolio from "./Portfolio.png";
 import ModernPortfolio from "./3dportfolio.png";
 import JobLane from "./tech/jobLane.png";
 import Express from "./tech/express.png";
 
 export {
-  iifatech,
   Narsun,
   logo,
   backend,
