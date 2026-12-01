@@ -24,10 +24,10 @@
 | --- | --- |
 | Hero | A 3D gaming desktop model you can rotate, scaled and repositioned on mobile |
 | About | Service cards with a parallax tilt effect |
-| Experience | Work history on a vertical timeline |
+| Experience | Work history on a vertical timeline (shown once `experiences` in `src/constants` has entries) |
 | Tech | Each skill as a floating 3D ball with the logo as a decal |
 | Works | Project cards with tilt, tags and GitHub links |
-| Feedbacks | Testimonial cards |
+| Feedbacks | Testimonial cards (shown once `testimonials` has entries) |
 | Contact | Email form sent with EmailJS, next to a spinning 3D Earth, over a moving star field |
 
 ## Technical highlights
@@ -89,8 +89,6 @@ npm run dev       # http://localhost:5173
 npm run build
 npm run preview
 ```
-
-> **Heads up:** `src/constants/index.js`, `src/utils/motion.js` and `src/assets/company/iifatech.jpeg` are imported by the app but are not in the repository yet, so a fresh clone will not build until they are added.
 
 ## Credits
 
